@@ -40,6 +40,7 @@ describe("demo build helpers", () => {
     expect(out).toContain("window.SHD_SNAPSHOT");
     expect(out).toContain("forming at capture");
     expect(out).toContain("MODAL.raw.note");
+    expect(out).toContain("re-sync the chart after any interaction");
     expect(out.startsWith("// GENERATED")).toBe(true);
     expect(() => patchApp("// not the dashboard")).toThrow("patch anchor");
   });
