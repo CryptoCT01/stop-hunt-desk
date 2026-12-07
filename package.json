@@ -1,0 +1,9 @@
+{
+  "name": "stop-hunt-desk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stop-hunt zones from real CoinMarketCap derivatives, liquidations and OHLCV data; Jev writes paper trade plans and the desk keeps a public record.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "start": "bun src/server.ts", "test": "bun test ./test/", "shot": "bun scripts/shot.ts" }
+}

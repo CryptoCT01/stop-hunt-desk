@@ -1,0 +1,30 @@
+# Secrets and local env (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Runtime state, caches, archives, paper records, logs
+data/
+data-trial/
+probe/
+shots/
+node_modules/
+*.log
+logs/
+
+# Keys and local junk
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Machine-specific launchd plist (see docs/launchd.plist.example)
+*.plist

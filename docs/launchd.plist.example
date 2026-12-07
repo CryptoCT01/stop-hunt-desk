@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>com.stop-hunt-desk</string>
+<key>ProgramArguments</key><array><string>/usr/local/bin/bun</string><string>src/server.ts</string></array>
+<key>WorkingDirectory</key><string>/path/to/stop-hunt-desk</string>
+<key>RunAtLoad</key><true/><key>KeepAlive</key><true/><key>ThrottleInterval</key><integer>10</integer>
+<key>StandardOutPath</key><string>/path/to/stop-hunt-desk/data/server.log</string>
+<key>StandardErrorPath</key><string>/path/to/stop-hunt-desk/data/server.err.log</string>
+</dict></plist>
