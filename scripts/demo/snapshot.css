@@ -1,0 +1,9 @@
+/* Snapshot-only styles (docs/demo). Same palette as the live dashboard: #070808 background, white text, nothing under 11px. */
+#snapBanner{flex:0 0 auto;display:flex;align-items:center;gap:10px;padding:5px 12px;background:#070808;border-bottom:1px solid rgba(212,166,74,.55);color:#fff;font:500 12px/1.35 var(--ui)}
+#snapBanner .pill{flex:0 0 auto;font:700 11px var(--mono);letter-spacing:.08em;color:#070808;background:var(--gold);border-radius:4px;padding:2px 7px}
+#snapBanner a{color:var(--gold);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+#snapBanner b{font-weight:600}
+#cLive.snap{color:var(--gold)}#cLive.snap i{background:var(--gold);animation:none}
+#sz.snap-off label,#sz.snap-off .tabs,#sz.snap-off .iso{opacity:.5}
+#sz.snap-off input,#sz.snap-off button{cursor:not-allowed}
+@media (max-width:900px){#snapBanner{align-items:flex-start;flex-wrap:wrap}}

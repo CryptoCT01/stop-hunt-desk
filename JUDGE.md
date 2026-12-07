@@ -6,6 +6,8 @@ It ranks **stop-hunt zones** on the top 18 crypto perps (by real Binance perp op
 
 **Demo video / launch post:** [https://x.com/CryptoCT01/status/2129838786687168575](https://x.com/CryptoCT01/status/2129838786687168575)
 
+**Live demo (snapshot, no key needed):** [https://cryptoct01.github.io/stop-hunt-desk/demo/](https://cryptoct01.github.io/stop-hunt-desk/demo/). The real dashboard, running on one captured snapshot of real CMC data (the banner shows the capture time). Every panel, coin, timeframe, expand window and raw-response view works; futures sizing is shown disabled because it needs the local desk.
+
 If you only have a minute: run the tests, start the desk, then click the panels below. Every number on the dashboard comes from a CMC response or is computed from real CMC candles.
 
 ## Run it
@@ -23,6 +25,8 @@ The key is sent only in the `X-CMC_PRO_API_KEY` header and is scrubbed from ever
 Give the first quotes and liquidation calls ~15–30 seconds after start, then open the dashboard. The **API EVIDENCE** panel should show HTTP 200s and a real `credit_count`.
 
 ## What to look at
+
+> Quickest path: open the [snapshot demo](https://cryptoct01.github.io/stop-hunt-desk/demo/). Click a coin in the strip, switch 1H / 4H / 1D, open **API EVIDENCE → raw**, and use ⤢ to expand any panel. Nothing there is simulated: it is the desk's own output at the capture time.
 
 | Panel | What to notice |
 |---|---|

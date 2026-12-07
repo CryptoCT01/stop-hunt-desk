@@ -26,6 +26,8 @@ It runs **two paper books side by side**, each with its own $1,000 account, trad
 
 **Demo video:** [Watch the 77-second walkthrough on X](https://x.com/CryptoCT01/status/2129838786687168575) · **Launch post:** [@CryptoCT01 on X](https://x.com/CryptoCT01/status/2129838786687168575)
 
+**Live demo (snapshot):** [https://cryptoct01.github.io/stop-hunt-desk/demo/](https://cryptoct01.github.io/stop-hunt-desk/demo/) · a read-only copy of the real dashboard running on one captured snapshot of real CMC data, no key needed.
+
 **For judges:** [60-second guide](JUDGE.md) · [What the API made possible / where it got in the way](API_FEEDBACK.md)
 
 ## Real data only
@@ -232,6 +234,10 @@ and is never logged. Without `OPENROUTER_API_KEY` the desk still computes zones 
 
 GitHub Actions ([CI workflow](.github/workflows/ci.yml)) runs `bun install` and `bun test ./test/` on every push, with no secrets. A short path for judges is in [JUDGE.md](JUDGE.md).
 
+### Read-only snapshot demo (GitHub Pages)
+
+`docs/demo/` is a static copy of the same dashboard (`public/app.js` and `style.css`, with five asserted string patches) that reads one captured snapshot instead of a server. The snapshot is what the running desk's own read-only routes returned at one moment (`/api/state`, `/api/candles` for every coin and timeframe, `/api/evidence`, `/api/backtest`, `/api/settings`): real CMC data, no extra CMC calls, local paths scrubbed. A banner states the capture time. The clock is frozen at that moment, so "x min ago" and credits-today match the capture. The only control that needs the live server, futures sizing, is shown disabled with a tooltip. Rebuild from a new capture with `bun scripts/build-demo.ts <capture-dir>`; the live desk (`public/`, `src/`) is not touched by the demo.
+
 On macOS it can run as a LaunchAgent (`com.cryptot.stop-hunt-desk.plist`) so it keeps building its record.
 
 ## Zone scorecard: do the zones actually work?
@@ -349,7 +355,7 @@ same-origin JSON from 127.0.0.1). The paper engine reads them from there. Everyt
 
 `src/cmc.ts` CMC client and evidence · `src/levels.ts` 4h aggregation, ATR, pivots, S/R · `src/zones.ts` zone bands
 and score · `src/jev.ts` Jev request and answer · `src/guard.ts` guardrails · `src/sweep.ts` Sweep & Reclaim rule and its backtest (shared by live and replay) · `src/sizing.ts` position sizing, liquidation and safe leverage · `src/paper.ts` paper engine and
-scoreboard · `src/desk.ts` scheduler and state · `src/server.ts` HTTP · `public/` dashboard (`public/vendor/` Lightweight Charts) · `scripts/backtest.ts` hourly replay of both books · `scripts/regime.ts` daily regime test · `test/` bun tests (including checked-in CMC fixtures) · `JUDGE.md` 60-second guide · `API_FEEDBACK.md` API note.
+scoreboard · `src/desk.ts` scheduler and state · `src/server.ts` HTTP · `public/` dashboard (`public/vendor/` Lightweight Charts) · `scripts/backtest.ts` hourly replay of both books · `scripts/regime.ts` daily regime test · `scripts/build-demo.ts` + `scripts/demo/` and `docs/demo/` static snapshot demo · `test/` bun tests (including checked-in CMC fixtures) · `JUDGE.md` 60-second guide · `API_FEEDBACK.md` API note.
 
 ## Licence
 

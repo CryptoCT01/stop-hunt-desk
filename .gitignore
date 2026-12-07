@@ -28,3 +28,6 @@ Thumbs.db
 
 # Machine-specific launchd plist (see docs/launchd.plist.example)
 *.plist
+
+# The static GitHub Pages demo ships its snapshot data (real CMC captures, see scripts/build-demo.ts)
+!docs/demo/data/
