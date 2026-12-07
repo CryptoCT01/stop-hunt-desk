@@ -4,6 +4,8 @@
 
 # Stop-Hunt Desk
 
+[![CI](https://github.com/CryptoCT01/stop-hunt-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/CryptoCT01/stop-hunt-desk/actions/workflows/ci.yml)
+
 **Where are the stops resting, and is anyone being forced out right now?** Stop-Hunt Desk turns real
 CoinMarketCap derivatives data (perpetual open interest, funding and liquidations) plus CMC OHLCV into ranked
 **stop-hunt zones** on the top perps. **Jev** writes a trade plan for each top zone, rule guardrails check it, and a
@@ -23,6 +25,8 @@ It runs **two paper books side by side**, each with its own $1,000 account, trad
 ![Stop-Hunt Desk](docs/hero.png)
 
 **Demo video:** [Watch the 77-second walkthrough on X](https://x.com/CryptoCT01/status/2129838786687168575) · **Launch post:** [@CryptoCT01 on X](https://x.com/CryptoCT01/status/2129838786687168575)
+
+**For judges:** [60-second guide](JUDGE.md) · [What the API made possible / where it got in the way](API_FEEDBACK.md)
 
 ## Real data only
 
@@ -209,6 +213,8 @@ curl -H "X-CMC_PRO_API_KEY: $CMC_API_KEY" \
 - **`/v3/index/cmc100-historical` caps `count` at 10.** A longer request errors and still costs credits, so CMC100
   history could not be used as a regime input; the regime test uses BTC's daily trend and Fear & Greed instead.
 
+A longer write-up of the same points, with how the desk lives with them, is in [API_FEEDBACK.md](API_FEEDBACK.md).
+
 ## Setup
 
 ```bash
@@ -223,6 +229,8 @@ bun scripts/shot.ts docs/dashboard.png   # optional: headless-Chrome screenshot
 
 The key is sent only in the `X-CMC_PRO_API_KEY` header. It is scrubbed from every stored or displayed response
 and is never logged. Without `OPENROUTER_API_KEY` the desk still computes zones but places no plans.
+
+GitHub Actions ([CI workflow](.github/workflows/ci.yml)) runs `bun install` and `bun test ./test/` on every push, with no secrets. A short path for judges is in [JUDGE.md](JUDGE.md).
 
 On macOS it can run as a LaunchAgent (`com.cryptot.stop-hunt-desk.plist`) so it keeps building its record.
 
@@ -341,7 +349,7 @@ same-origin JSON from 127.0.0.1). The paper engine reads them from there. Everyt
 
 `src/cmc.ts` CMC client and evidence · `src/levels.ts` 4h aggregation, ATR, pivots, S/R · `src/zones.ts` zone bands
 and score · `src/jev.ts` Jev request and answer · `src/guard.ts` guardrails · `src/sweep.ts` Sweep & Reclaim rule and its backtest (shared by live and replay) · `src/sizing.ts` position sizing, liquidation and safe leverage · `src/paper.ts` paper engine and
-scoreboard · `src/desk.ts` scheduler and state · `src/server.ts` HTTP · `public/` dashboard (`public/vendor/` Lightweight Charts) · `scripts/backtest.ts` hourly replay of both books · `scripts/regime.ts` daily regime test · `test/` bun tests.
+scoreboard · `src/desk.ts` scheduler and state · `src/server.ts` HTTP · `public/` dashboard (`public/vendor/` Lightweight Charts) · `scripts/backtest.ts` hourly replay of both books · `scripts/regime.ts` daily regime test · `test/` bun tests (including checked-in CMC fixtures) · `JUDGE.md` 60-second guide · `API_FEEDBACK.md` API note.
 
 ## Licence
 

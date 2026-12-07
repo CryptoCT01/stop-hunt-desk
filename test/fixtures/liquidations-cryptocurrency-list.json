@@ -1,0 +1,50 @@
+{
+  "data": {
+    "cryptocurrencies": [
+      {
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "crypto_id": 1,
+        "cmc_rank": 1,
+        "quotes": [
+          {
+            "symbol": "USD",
+            "long_liquidations_1h": 183962962.51,
+            "short_liquidations_1h": 3316888.61,
+            "long_liquidations_4h": 291590663.23,
+            "short_liquidations_4h": 10491674.95,
+            "long_liquidations_24h": 620102660.85,
+            "short_liquidations_24h": 148606085.22,
+            "last_updated": "2026-12-04T19:30:00.000Z"
+          }
+        ]
+      },
+      {
+        "name": "Wrapped Bitcoin stand-in",
+        "symbol": "BTC",
+        "crypto_id": 999,
+        "cmc_rank": 800,
+        "quotes": [
+          {
+            "symbol": "USD",
+            "long_liquidations_1h": 10,
+            "short_liquidations_1h": 20,
+            "long_liquidations_4h": 30,
+            "short_liquidations_4h": 40,
+            "long_liquidations_24h": 0,
+            "short_liquidations_24h": 50,
+            "last_updated": "2026-12-04T19:30:00.000Z"
+          }
+        ]
+      }
+    ],
+    "total_size": 1030,
+    "has_more": true
+  },
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 10,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "data": {
+    "id": 1,
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "quotes": [
+      {
+        "time_open": "2026-12-04T17:00:00.000Z",
+        "time_close": "2026-12-04T17:59:59.999Z",
+        "time_high": "2026-12-04T17:12:00.000Z",
+        "time_low": "2026-12-04T17:48:00.000Z",
+        "quote": { "USD": { "open": 49800, "high": 50120, "low": 49650, "close": 49910, "volume": 912345678 } }
+      },
+      {
+        "time_open": "2026-12-04T18:00:00.000Z",
+        "time_close": "2026-12-04T18:59:59.999Z",
+        "time_high": "2026-12-04T18:05:00.000Z",
+        "time_low": "2026-12-04T18:40:00.000Z",
+        "quote": { "USD": { "open": 49910, "high": 49980, "low": 49200, "close": 49327.4, "volume": 934567890 } }
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 12,
+    "credit_count": 1
+  }
+}

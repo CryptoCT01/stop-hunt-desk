@@ -1,0 +1,20 @@
+{
+  "data": [
+    { "update_time": "2026-11-25T00:00:00.000Z", "value": 198.1 },
+    { "update_time": "2026-11-26T00:00:00.000Z", "value": 197.4 },
+    { "update_time": "2026-11-27T00:00:00.000Z", "value": 201.0 },
+    { "update_time": "2026-11-28T00:00:00.000Z", "value": 199.2 },
+    { "update_time": "2026-11-29T00:00:00.000Z", "value": 196.8 },
+    { "update_time": "2026-11-30T00:00:00.000Z", "value": 195.1 },
+    { "update_time": "2026-12-01T00:00:00.000Z", "value": 194.0 },
+    { "update_time": "2026-12-02T00:00:00.000Z", "value": 192.6 },
+    { "update_time": "2026-12-03T00:00:00.000Z", "value": 191.2 },
+    { "update_time": "2026-12-04T00:00:00.000Z", "value": 188.7 }
+  ],
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 6,
+    "credit_count": 1
+  }
+}

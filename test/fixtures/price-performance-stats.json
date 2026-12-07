@@ -1,0 +1,21 @@
+{
+  "data": {
+    "1": {
+      "id": 1,
+      "symbol": "BTC",
+      "periods": {
+        "24h": { "quote": { "USD": { "percent_change": -6.1 } } },
+        "7d": { "quote": { "USD": { "percent_change": -15 } } },
+        "30d": { "quote": { "USD": { "open": 58000, "close": 49327.4 } } },
+        "90d": { "quote": { "USD": {} } },
+        "365d": { "quote": { "USD": { "percent_change": 42.5 } } }
+      }
+    }
+  },
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 9,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "data": {
+    "1": {
+      "id": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "quotes": [
+        {
+          "time_open": "2026-12-04T18:00:00.000Z",
+          "quote": { "USD": { "open": 49910, "high": 49980, "low": 49200, "close": 49327.4, "volume": 934567890 } }
+        }
+      ]
+    },
+    "1027": {
+      "id": 1027,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "quotes": [
+        {
+          "time_open": "2026-12-04T17:00:00.000Z",
+          "quote": { "USD": { "open": 3140, "high": 3160, "low": 3128, "close": 3150, "volume": 123456789 } }
+        },
+        {
+          "time_open": "2026-12-04T18:00:00.000Z",
+          "quote": { "USD": { "open": 3150, "high": 3155, "low": 3100, "close": 3120.55, "volume": 134567890 } }
+        }
+      ]
+    }
+  },
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 15,
+    "credit_count": 1
+  }
+}

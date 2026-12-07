@@ -1,0 +1,63 @@
+{
+  "data": {
+    "crypto_id": 1,
+    "symbol": "BTC",
+    "num_market_pairs": 182,
+    "market_pairs": [
+      {
+        "exchange": { "exchange_id": 270, "exchange_name": "Binance" },
+        "market_pair_symbol": "BTC/USDT",
+        "category": "perpetual",
+        "outlier_detected": false,
+        "quotes": [{ "open_interest": 6092520667.36 }],
+        "exchange_reported_quotes": [
+          {
+            "price": 49387.1,
+            "open_interest": 6092520667.36,
+            "index_price": 49334.44,
+            "index_basis": 0.00047,
+            "funding_rate": 0.00009932,
+            "last_updated": "2026-12-04T19:27:17.000Z"
+          }
+        ]
+      },
+      {
+        "exchange": { "exchange_id": 294, "exchange_name": "OKX" },
+        "market_pair_symbol": "BTC/USDT",
+        "category": "perpetual",
+        "outlier_detected": false,
+        "quotes": [{ "open_interest": 2030840222.45 }],
+        "exchange_reported_quotes": [
+          {
+            "price": 49380.2,
+            "open_interest": 2030840222.45,
+            "funding_rate": -0.00005,
+            "last_updated": "2026-12-04T19:27:17.000Z"
+          }
+        ]
+      },
+      {
+        "exchange": { "exchange_id": 1, "exchange_name": "OutlierVenue" },
+        "market_pair_symbol": "BTC/USDT",
+        "category": "perpetual",
+        "outlier_detected": true,
+        "quotes": [{ "open_interest": 999999999999 }],
+        "exchange_reported_quotes": [{ "open_interest": 999999999999, "funding_rate": 0.01 }]
+      },
+      {
+        "exchange": { "exchange_id": 2, "exchange_name": "DatedFutures" },
+        "market_pair_symbol": "BTC/USDT",
+        "category": "futures",
+        "outlier_detected": false,
+        "quotes": [{ "open_interest": 500000000 }],
+        "exchange_reported_quotes": [{ "open_interest": 500000000, "funding_rate": 0 }]
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 18,
+    "credit_count": 1
+  }
+}

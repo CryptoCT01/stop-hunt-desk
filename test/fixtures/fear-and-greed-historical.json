@@ -1,0 +1,13 @@
+{
+  "data": [
+    { "timestamp": "1765065600", "value": 22, "value_classification": "Extreme Fear" },
+    { "timestamp": "1765152000", "value": 28, "value_classification": "Fear" },
+    { "timestamp": "1765238400", "value": 31, "value_classification": "Fear" }
+  ],
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 5,
+    "credit_count": 1
+  }
+}

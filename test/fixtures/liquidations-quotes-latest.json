@@ -1,0 +1,22 @@
+{
+  "data": {
+    "quotes": [
+      {
+        "symbol": "USD",
+        "long_liquidations_1h": 210000000,
+        "short_liquidations_1h": 45000000,
+        "long_liquidations_4h": 410000000,
+        "short_liquidations_4h": 90000000,
+        "long_liquidations_24h": 980000000,
+        "short_liquidations_24h": 320000000,
+        "last_updated": "2026-12-04T19:30:00.000Z"
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 7,
+    "credit_count": 1
+  }
+}

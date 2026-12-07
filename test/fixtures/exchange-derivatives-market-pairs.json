@@ -1,0 +1,33 @@
+{
+  "data": {
+    "exchange_slug": "binance",
+    "market_pairs": [
+      {
+        "market_pair_base": { "crypto_id": 1, "symbol": "BTC" },
+        "category": "perpetual",
+        "quotes": [{ "open_interest": 4000000000 }]
+      },
+      {
+        "market_pair_base": { "crypto_id": 1, "symbol": "BTC" },
+        "category": "perpetual",
+        "quotes": [{ "open_interest": 2092520667.36 }]
+      },
+      {
+        "market_pair_base": { "crypto_id": 1027, "symbol": "ETH" },
+        "category": "perpetual",
+        "quotes": [{ "open_interest": 1800000000 }]
+      },
+      {
+        "market_pair_base": { "crypto_id": 5426, "symbol": "SOL" },
+        "category": "perpetual",
+        "quotes": [{ "open_interest": 0 }]
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 22,
+    "credit_count": 2
+  }
+}

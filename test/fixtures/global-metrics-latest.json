@@ -1,0 +1,25 @@
+{
+  "data": {
+    "btc_dominance": 58.4,
+    "btc_dominance_24h_percentage_change": 0.7,
+    "eth_dominance": 11.2,
+    "quote": {
+      "USD": {
+        "total_market_cap": 3100000000000,
+        "total_market_cap_yesterday_percentage_change": -3.2,
+        "total_volume_24h": 180000000000,
+        "derivatives_volume_24h": 92000000000,
+        "derivatives_24h_percentage_change": -8.1,
+        "stablecoin_market_cap": 280000000000,
+        "altcoin_market_cap": 940000000000,
+        "last_updated": "2026-12-04T19:30:00.000Z"
+      }
+    }
+  },
+  "status": {
+    "timestamp": "2026-12-04T19:31:16.787Z",
+    "error_code": "0",
+    "elapsed": 4,
+    "credit_count": 1
+  }
+}
