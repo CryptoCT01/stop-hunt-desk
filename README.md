@@ -22,7 +22,7 @@ It runs **two paper books side by side**, each with its own $1,000 account, trad
 
 ![Stop-Hunt Desk](docs/hero.png)
 
-**Demo video:** [YouTube link to be added]
+**Demo video:** [Watch the 77-second walkthrough on X](https://x.com/CryptoCT01/status/2129838786687168575) · **Launch post:** [@CryptoCT01 on X](https://x.com/CryptoCT01/status/2129838786687168575)
 
 ## Real data only
 
