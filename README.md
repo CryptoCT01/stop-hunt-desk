@@ -24,6 +24,10 @@ It runs **two paper books side by side**, each with its own $1,000 account, trad
 
 ![Stop-Hunt Desk](docs/hero.png)
 
+![Books · paper window](docs/books.png)
+
+*The **Books · paper** ⤢ window on the live desk, captured 8 Dec 2026 18:33 UK. **Limit book:** net P&L +$0.00, open P&L +$0.86, 2 open · 10 pending, equity $1,000.00. **S&R shorts only:** net P&L +$46.65 (+4.67%), +4.67R (avg +1.56R), win rate 100% (3/3), max drawdown $0.00, open P&L +$9.86, 1 open · 0 pending, equity $1,046.65. The window is laid out to fit without scrolling at 1280×720, 1440×900 and 1512×982; the equity curve takes the space left between the comparison table and the closed paper trades. Open P&L moves with the live CMC price.*
+
 **Demo video:** [Watch the 77-second walkthrough on X](https://x.com/CryptoCT01/status/2129838786687168575) · **Launch post:** [@CryptoCT01 on X](https://x.com/CryptoCT01/status/2129838786687168575)
 
 **Live demo (snapshot):** [https://cryptoct01.github.io/stop-hunt-desk/demo/](https://cryptoct01.github.io/stop-hunt-desk/demo/) · a read-only copy of the real dashboard running on one captured snapshot of real CMC data, no key needed.

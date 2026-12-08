@@ -1,8 +1,8 @@
 {
- "capturedAt": 1796659570502,
- "capturedAtISO": "2026-12-07T16:06:10.502Z",
- "utc": "7 Dec 2026 16:06 UTC",
- "uk": "16:06 UK",
+ "capturedAt": 1796754814079,
+ "capturedAtISO": "2026-12-08T18:33:34.079Z",
+ "utc": "8 Dec 2026 18:33 UTC",
+ "uk": "18:33 UK",
  "coins": [
   "BTC",
   "ETH",
@@ -16,15 +16,14 @@
   "UNI",
   "LINK",
   "SUI",
-  "ADA",
   "TRX",
-  "WLD",
-  "BCH",
+  "ADA",
   "LTC",
-  "ENA",
-  "AVAX"
+  "BCH",
+  "AVAX",
+  "WLD"
  ],
- "candleFiles": 57,
+ "candleFiles": 54,
  "evidenceFiles": 40,
  "evidenceTrimmed": 0,
  "source": "the running desk's own read-only /api/state, /api/candles, /api/evidence, /api/backtest and /api/settings routes (no extra CMC calls)"
